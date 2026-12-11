@@ -18,8 +18,13 @@
 <p align="left">
 
   <!-- ERP & Backend -->
-  <a href="https://www.odoo.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/odoo/odoo-icon.svg" alt="odoo" width="40" height="40"/>
+  <a href="https://www.odoo.com" target="_blank" rel="noreferrer">
+    <picture>
+        <!-- Modo oscuro: logo blanco para que se vea sobre el fondo negro -->
+       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/odoo/ffffff">
+       <!-- Modo claro (por defecto): morado corporativo de Odoo -->
+       <img src="https://cdn.simpleicons.org/odoo/714B67" alt="odoo" width="40" height="40"/>
+    </picture>
   </a>
   <a href="https://www.python.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
